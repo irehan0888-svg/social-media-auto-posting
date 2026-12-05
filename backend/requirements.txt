@@ -1,0 +1,17 @@
+# ContentMachine 365 - Backend Requirements (Vercel + MongoDB)
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+httpx==0.26.0
+openai==1.7.2
+anthropic==0.8.1
+boto3==1.34.22
+stripe==7.8.0
+motor==3.3.2
+mangum==0.17.0
+pymongo==4.6.1
